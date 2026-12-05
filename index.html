@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yuan Ma</title>
+  <meta name="description" content="Yuan Ma - AI Researcher and Builder. Selected research papers, open-source software, and technical updates." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2318181b'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-size='26' font-weight='700' letter-spacing='-1'%3EYM%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="top-nav">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="#about">Yuan Ma</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#publications">Selected Works</a>
+        <a href="#updates">Updates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section hero-section">
+      <div class="container hero-inner">
+        <h1 class="hero-name" id="profile-name">Yuan Ma</h1>
+        <p class="hero-tagline" id="profile-tagline"></p>
+        <div class="hero-bio" id="profile-bio"></div>
+        <div class="hero-pills" id="profile-links"></div>
+      </div>
+    </section>
+
+    <section id="publications" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Selected Works</h2>
+          <p class="section-sub">
+            Highlighted peer-reviewed publications and open-source releases.
+            <span class="footnote-inline">(* Equal contribution, ‡ Project lead, † Corresponding author)</span>
+          </p>
+        </div>
+        <div class="pub-list" id="pub-list"></div>
+        <p class="scholar-note">
+          For the complete publication archive and citation metrics, see
+          <a href="https://scholar.google.com/citations?hl=en&user=pNCJBfgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>.
+        </p>
+      </div>
+    </section>
+
+    <section id="updates" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Updates</h2>
+        </div>
+        <ul class="updates-list" id="updates-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="section section-alt site-footer">
+    <div class="container footer-inner">
+      <p class="footer-contact">
+        Open to research discussions, open-source collaboration, and challenging engineering problems.
+        Reach out at <a id="footer-email" href="mailto:yma020178@gmail.com">yma020178@gmail.com</a>.
+      </p>
+      <p class="footer-meta">&copy; <span id="footer-year">2026</span> Yuan Ma</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Expanded figure view">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close expanded figure">&times;</button>
+    <figure class="lightbox-frame">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
