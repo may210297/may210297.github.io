@@ -3,12 +3,12 @@ window.SITE_DATA = {
     name: "Yuan Ma",
     tagline: "AI Researcher & Builder · 📍 Beijing",
     bio: "👋 Exploring open problems in AI and building systems that work.",
-    email: "yma020178@gmail.com",
+    email: "610712916@qq.com",
     links: [
       { label: "Google Scholar", href: "https://scholar.google.com/citations?hl=en&user=pNCJBfgAAAAJ" },
       { label: "GitHub", href: "https://github.com/may210297" },
       { label: "X", href: "https://x.com/mayuan0602" },
-      { label: "Email", href: "mailto:yma020178@gmail.com" }
+      { label: "Email", href: "mailto:610712916@qq.com" }
     ]
   },
   publications: [
