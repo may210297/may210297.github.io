@@ -1,8 +1,8 @@
 window.SITE_DATA = {
   profile: {
     name: "Yuan Ma",
-    tagline: "AI Researcher & Builder · Beijing",
-    bio: "Exploring open problems in AI and building systems that work.",
+    tagline: "AI Researcher & Builder · 📍 Beijing",
+    bio: "👋 Exploring open problems in AI and building systems that work.",
     email: "yma020178@gmail.com",
     links: [
       { label: "Google Scholar", href: "https://scholar.google.com/citations?hl=en&user=pNCJBfgAAAAJ" },
