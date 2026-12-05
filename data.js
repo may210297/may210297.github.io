@@ -35,7 +35,7 @@ window.SITE_DATA = {
         { name: "Bailin Li" },
         { name: "Kun Zhan", marks: "†" }
       ],
-      summary: "Couples visual foresight prediction with sparse 2D motion tracking via Future-Conditioned Cross-Attention during training while discarding all auxiliary branches at deployment for zero extra inference parameters (98.8% LIBERO, 80.5% LIBERO-Plus OOD, 56.9% RoboCasa GR-1).",
+      summary: "Couples visual foresight with sparse 2D motion tracking during training, adding zero extra parameters at inference (98.8% LIBERO, 80.5% OOD).",
       links: [
         { label: "arXiv", href: "https://arxiv.org/abs/2607.14739" },
         { label: "project page", href: "https://liauto-research.github.io/FoMoVLA/" },
@@ -70,7 +70,7 @@ window.SITE_DATA = {
         { name: "Sheng Sun" },
         { name: "Xianpeng Lang" }
       ],
-      summary: "Parameter-free, performance-driven visual token pruning via dynamic queries and Gumbel-Softmax selection, reducing FLOPs by 59.1% and latency by 38.2% while improving LIBERO task success rate by +2.6%.",
+      summary: "Parameter-free differentiable visual token pruning for VLA models (-59.1% FLOPs, -38.2% latency, +2.6% LIBERO success).",
       links: [
         { label: "arXiv", href: "https://arxiv.org/abs/2509.12594" },
         { label: "project page", href: "https://liauto-research.github.io/LightVLA/" },

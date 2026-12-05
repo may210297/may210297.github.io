@@ -183,24 +183,24 @@ a:hover {
 
 .pub-row {
   display: grid;
-  grid-template-columns: 184px minmax(0, 1fr);
-  gap: 22px;
+  grid-template-columns: 176px minmax(0, 1fr);
+  gap: 20px;
   align-items: start;
-  padding: 18px 0;
+  padding: 14px 0;
   border-bottom: 1px solid var(--border-light);
 }
 
 .pub-row:last-child {
   border-bottom: none;
-  padding-bottom: 6px;
+  padding-bottom: 4px;
 }
 
 .pub-thumb {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 184px;
-  height: 112px;
+  width: 176px;
+  height: 104px;
   padding: 4px;
   background: #ffffff;
   border: 1px solid var(--border);
