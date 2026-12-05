@@ -1,8 +1,8 @@
 window.SITE_DATA = {
   profile: {
     name: "Yuan Ma",
-    tagline: "AI Researcher & Builder · 📍 Beijing",
-    bio: "👋 Exploring open problems in AI and building systems that work.",
+    tagline: "AI Researcher · 📍 Beijing",
+    bio: "Previously worked on embodied AI and vision-language-action models at Li Auto. M.S. from Tsinghua University and B.E. from Tongji University.",
     email: "610712916@qq.com",
     links: [
       { label: "Google Scholar", href: "https://scholar.google.com/citations?hl=en&user=pNCJBfgAAAAJ" },
@@ -11,6 +11,25 @@ window.SITE_DATA = {
       { label: "Email", href: "mailto:610712916@qq.com" }
     ]
   },
+  education: [
+    {
+      period: "2022 - 2025",
+      school: "Tsinghua University",
+      degree: "M.S."
+    },
+    {
+      period: "2017 - 2022",
+      school: "Tongji University",
+      degree: "B.E."
+    }
+  ],
+  experience: [
+    {
+      period: "Previously",
+      org: "Li Auto",
+      role: "AI Researcher (Embodied AI & Vision-Language-Action Models)"
+    }
+  ],
   publications: [
     {
       id: "fomovla",

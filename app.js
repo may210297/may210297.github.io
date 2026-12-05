@@ -130,6 +130,33 @@
     pubList.appendChild(row);
   });
 
+  // Education & Experience
+  const eduList = document.getElementById("education-list");
+  if (eduList && data.education) {
+    data.education.forEach((item) => {
+      const li = el("li", "timeline-item");
+      li.appendChild(el("span", "timeline-period", item.period));
+      const main = el("span", "timeline-main");
+      main.appendChild(el("strong", "", item.school));
+      main.appendChild(el("span", "timeline-detail", ", " + item.degree));
+      li.appendChild(main);
+      eduList.appendChild(li);
+    });
+  }
+
+  const expList = document.getElementById("experience-list");
+  if (expList && data.experience) {
+    data.experience.forEach((item) => {
+      const li = el("li", "timeline-item");
+      li.appendChild(el("span", "timeline-period", item.period));
+      const main = el("span", "timeline-main");
+      main.appendChild(el("strong", "", item.org));
+      main.appendChild(el("span", "timeline-detail", ", " + item.role));
+      li.appendChild(main);
+      expList.appendChild(li);
+    });
+  }
+
   // Updates
   const updatesList = document.getElementById("updates-list");
   data.updates.forEach((item) => {
