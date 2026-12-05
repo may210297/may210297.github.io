@@ -2,7 +2,7 @@ window.SITE_DATA = {
   profile: {
     name: "Yuan Ma",
     tagline: "AI Researcher · 📍 Beijing",
-    bio: "Previously worked on embodied AI and vision-language-action models at Li Auto. M.S. from Tsinghua University and B.E. from Tongji University.",
+    bio: "AI Researcher at SimpleAI working on pre-training. Previously worked on embodied AI and vision-language-action models at Li Auto. M.S. from Tsinghua University and B.E. from Tongji University.",
     email: "610712916@qq.com",
     links: [
       { label: "Google Scholar", href: "https://scholar.google.com/citations?hl=en&user=pNCJBfgAAAAJ" },
@@ -24,6 +24,11 @@ window.SITE_DATA = {
     }
   ],
   experience: [
+    {
+      period: "Present",
+      org: "SimpleAI",
+      role: "AI Researcher (Pre-training)"
+    },
     {
       period: "Previously",
       org: "Li Auto",
