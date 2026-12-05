@@ -2,31 +2,13 @@ window.SITE_DATA = {
   profile: {
     name: "Yuan Ma",
     tagline: "AI Researcher & Builder · Beijing",
-    bio: [
-      "Exploring open problems in AI and building systems that work. Selected papers and open-source releases are listed below."
-    ],
+    bio: "Exploring open problems in AI and building systems that work.",
     email: "yma020178@gmail.com",
     links: [
-      {
-        label: "Google Scholar",
-        href: "https://scholar.google.com/citations?hl=en&user=pNCJBfgAAAAJ",
-        icon: "scholar"
-      },
-      {
-        label: "GitHub",
-        href: "https://github.com/may210297",
-        icon: "github"
-      },
-      {
-        label: "X",
-        href: "https://x.com/mayuan0602",
-        icon: "x"
-      },
-      {
-        label: "Email",
-        href: "mailto:yma020178@gmail.com",
-        icon: "mail"
-      }
+      { label: "Google Scholar", href: "https://scholar.google.com/citations?hl=en&user=pNCJBfgAAAAJ" },
+      { label: "GitHub", href: "https://github.com/may210297" },
+      { label: "X", href: "https://x.com/mayuan0602" },
+      { label: "Email", href: "mailto:yma020178@gmail.com" }
     ]
   },
   publications: [
@@ -34,11 +16,11 @@ window.SITE_DATA = {
       id: "fomovla",
       shortName: "FoMoVLA",
       title: "FoMoVLA: Bridging Visual Foresight and Motion Guidance for Vision-Language-Action Models",
+      titleHref: "https://liauto-research.github.io/FoMoVLA/",
       venue: "AAAI 2027",
       role: "Co-First & Project Lead",
-      year: 2027,
       image: "./assets/fomovla.png",
-      imageAlt: "FoMoVLA framework architecture coupling visual foresight prediction with sparse 2D point tracking via Future-Conditioned Cross-Attention",
+      imageAlt: "FoMoVLA architecture overview",
       authors: [
         { name: "Wei Li", marks: "*" },
         { name: "Peijin Jia", marks: "*" },
@@ -53,17 +35,11 @@ window.SITE_DATA = {
         { name: "Bailin Li" },
         { name: "Kun Zhan", marks: "†" }
       ],
-      summary: "Couples compact visual foresight feature prediction with patch-aligned sparse 2D point tracking through Future-Conditioned Cross-Attention during training. All auxiliary decoders and teacher trackers are discarded at deployment, adding zero extra inference parameters.",
-      metrics: [
-        "98.8% LIBERO",
-        "80.5% LIBERO-Plus OOD",
-        "56.9% RoboCasa GR-1",
-        "0 Extra Inference Params"
-      ],
+      summary: "Couples visual foresight prediction with sparse 2D motion tracking via Future-Conditioned Cross-Attention during training while discarding all auxiliary branches at deployment for zero extra inference parameters (98.8% LIBERO, 80.5% LIBERO-Plus OOD, 56.9% RoboCasa GR-1).",
       links: [
         { label: "arXiv", href: "https://arxiv.org/abs/2607.14739" },
-        { label: "Project Page", href: "https://liauto-research.github.io/FoMoVLA/" },
-        { label: "Code", href: "https://github.com/may210297/FoMoVLA" }
+        { label: "project page", href: "https://liauto-research.github.io/FoMoVLA/" },
+        { label: "code", href: "https://github.com/may210297/FoMoVLA" }
       ],
       bibtex: `@inproceedings{li2027fomovla,
   title     = {FoMoVLA: Bridging Visual Foresight and Motion Guidance for Vision-Language-Action Models},
@@ -77,11 +53,11 @@ window.SITE_DATA = {
       id: "lightvla",
       shortName: "LightVLA",
       title: "The Better You Learn, The Smarter You Prune: Towards Efficient Vision-Language-Action Models via Differentiable Token Pruning",
+      titleHref: "https://liauto-research.github.io/LightVLA/",
       venue: "ICRA 2026",
       role: "Project Lead",
-      year: 2026,
       image: "./assets/lightvla.jpg",
-      imageAlt: "LightVLA differentiable visual token pruning framework using dynamic queries and Gumbel-Softmax selection",
+      imageAlt: "LightVLA differentiable visual token pruning framework",
       authors: [
         { name: "Titong Jiang", marks: "*" },
         { name: "Xuefeng Jiang", marks: "*" },
@@ -94,18 +70,12 @@ window.SITE_DATA = {
         { name: "Sheng Sun" },
         { name: "Xianpeng Lang" }
       ],
-      summary: "Introduces parameter-free, performance-driven visual token pruning via dynamic queries and Gumbel-Softmax selection, retaining task-critical visual tokens without heuristic thresholds to improve both inference speed and manipulation success.",
-      metrics: [
-        "-59.1% FLOPs",
-        "-38.2% Latency",
-        "+2.6% LIBERO Success",
-        "0 Extra Trainable Params"
-      ],
+      summary: "Parameter-free, performance-driven visual token pruning via dynamic queries and Gumbel-Softmax selection, reducing FLOPs by 59.1% and latency by 38.2% while improving LIBERO task success rate by +2.6%.",
       links: [
         { label: "arXiv", href: "https://arxiv.org/abs/2509.12594" },
-        { label: "Project Page", href: "https://liauto-research.github.io/LightVLA/" },
-        { label: "Code", href: "https://github.com/LiAutoAD/LightVLA" },
-        { label: "Checkpoints", href: "https://huggingface.co/TTJiang/models?search=lightvla" }
+        { label: "project page", href: "https://liauto-research.github.io/LightVLA/" },
+        { label: "code", href: "https://github.com/LiAutoAD/LightVLA" },
+        { label: "checkpoints", href: "https://huggingface.co/TTJiang/models?search=lightvla" }
       ],
       bibtex: `@inproceedings{jiang2026lightvla,
   title     = {The Better You Learn, The Smarter You Prune: Towards Efficient Vision-Language-Action Models via Differentiable Token Pruning},
@@ -119,11 +89,11 @@ window.SITE_DATA = {
   updates: [
     {
       date: "2026.11",
-      text: "FoMoVLA was accepted to AAAI 2027, with clean open-source training and zero-overhead inference code released on GitHub."
+      text: "FoMoVLA was accepted to AAAI 2027; training and zero-overhead inference code released on GitHub."
     },
     {
       date: "2026.01",
-      text: "LightVLA was accepted to ICRA 2026, with code and pretrained checkpoints publicly released."
+      text: "LightVLA was accepted to ICRA 2026; code and pretrained checkpoints released."
     }
   ]
 };
