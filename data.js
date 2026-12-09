@@ -74,6 +74,43 @@ window.SITE_DATA = {
 }`
     },
     {
+      id: "vggtr",
+      shortName: "VGGT-R",
+      title: "Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies",
+      titleHref: "https://gezbww.github.io/VGGT-R/",
+      venue: "arXiv 2026",
+      role: "Co-First",
+      image: "./assets/vggtr.png",
+      imageAlt: "VGGT-R framework with restricted attention and register-guided token selection",
+      authors: [
+        { name: "Xuefeng Jiang", marks: "*" },
+        { name: "Zibin Geng", marks: "*" },
+        { name: "Yuan Ma", marks: "*", self: true },
+        { name: "Jia Li" },
+        { name: "Peijin Jia" },
+        { name: "Sheng Sun" },
+        { name: "Wenke Huang" },
+        { name: "Guoping Pan" },
+        { name: "Yi Cheng" },
+        { name: "Yuheng Wang" },
+        { name: "Liujiang Yan", marks: "†" },
+        { name: "Ke Wang", marks: "†" }
+      ],
+      summary: "Training-free acceleration for VGGT using pretrained register tokens as cross-frame proxies, cutting front-end attention by ~99% for a 3.2x speedup at 1,000 frames while improving 7-Scenes depth (+16.7%) and reconstruction (+28.1%).",
+      links: [
+        { label: "arXiv", href: "https://arxiv.org/abs/2612.07812" },
+        { label: "project page", href: "https://gezbww.github.io/VGGT-R/" }
+      ],
+      bibtex: `@misc{jiang2026vggtr,
+  title         = {Rethinking Efficient Multi-view {3D} Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies},
+  author        = {Xuefeng Jiang and Zibin Geng and Yuan Ma and Jia Li and Peijin Jia and Sheng Sun and Wenke Huang and Guoping Pan and Yi Cheng and Yuheng Wang and Liujiang Yan and Ke Wang},
+  year          = {2026},
+  eprint        = {2612.07812},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2612.07812}
+}`
+    },
+    {
       id: "lightvla",
       shortName: "LightVLA",
       title: "The Better You Learn, The Smarter You Prune: Towards Efficient Vision-Language-Action Models via Differentiable Token Pruning",
@@ -111,6 +148,10 @@ window.SITE_DATA = {
     }
   ],
   updates: [
+    {
+      date: "2026.12",
+      text: "VGGT-R (training-free multi-view 3D geometric perception acceleration via pretrained registers) released on arXiv."
+    },
     {
       date: "2026.11",
       text: "FoMoVLA was accepted to AAAI 2027; training and zero-overhead inference code released on GitHub."
