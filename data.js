@@ -147,6 +147,18 @@ window.SITE_DATA = {
 }`
     }
   ],
+  blogs: [
+    // Add published public technical blogs here; the section renders automatically once non-empty.
+    // Example:
+    // {
+    //   date: "2026.12",
+    //   title: "Blog Title",
+    //   org: "SimpleAI Tech Blog",
+    //   role: "Author",
+    //   href: "https://...",
+    //   summary: "One-line technical takeaway."
+    // }
+  ],
   updates: [
     {
       date: "2026.12",

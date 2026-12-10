@@ -130,6 +130,37 @@
     pubList.appendChild(row);
   });
 
+  // Technical Blogs (auto-hidden when empty so no "Coming soon" clutter appears)
+  const blogsSection = document.querySelector('[data-section="blogs"]');
+  const navBlogs = document.getElementById("nav-blogs");
+  const blogList = document.getElementById("blog-list");
+  if (blogsSection && blogList && Array.isArray(data.blogs) && data.blogs.length > 0) {
+    blogsSection.id = "blogs";
+    blogsSection.hidden = false;
+    if (navBlogs) navBlogs.hidden = false;
+    data.blogs.forEach((post) => {
+      const li = el("li", "blog-item");
+      li.appendChild(el("span", "blog-date", post.date));
+      const body = el("div", "");
+      const line = el("div", "");
+      const a = el("a", "blog-title", post.title);
+      a.href = post.href;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      line.appendChild(a);
+      const metaParts = [post.org, post.role].filter(Boolean);
+      if (metaParts.length) {
+        line.appendChild(el("span", "blog-meta", "· " + metaParts.join(" · ")));
+      }
+      body.appendChild(line);
+      if (post.summary) {
+        body.appendChild(el("p", "blog-summary", post.summary));
+      }
+      li.appendChild(body);
+      blogList.appendChild(li);
+    });
+  }
+
   // Education & Experience
   const eduList = document.getElementById("education-list");
   if (eduList && data.education) {

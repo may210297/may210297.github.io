@@ -359,6 +359,54 @@ a:hover {
   white-space: pre;
 }
 
+/* Technical Blogs (Auto-shown once populated) */
+.blog-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.blog-item {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  gap: 14px;
+  align-items: baseline;
+  font-size: 14px;
+}
+
+.blog-date {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--ink-muted);
+}
+
+.blog-title {
+  font-family: var(--font-heading);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink-strong);
+}
+
+.blog-title:hover {
+  color: var(--link);
+}
+
+.blog-meta {
+  font-size: 13px;
+  color: var(--ink-muted);
+  margin-left: 6px;
+}
+
+.blog-summary {
+  margin: 3px 0 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ink-muted);
+}
+
 /* Education & Experience Two-Column Compact Row */
 .background-grid {
   display: grid;
@@ -521,7 +569,8 @@ a:hover {
     height: 120px;
   }
 
-  .update-item {
+  .update-item,
+  .blog-item {
     grid-template-columns: 1fr;
     gap: 2px;
   }
